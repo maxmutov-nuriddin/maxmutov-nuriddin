@@ -23,6 +23,8 @@ I build web products from real problems: from the database and API to the interf
 
 AI integrations: Claude API, Gemini, Groq, ElevenLabs.
 
+**Certificates:** freeCodeCamp Front-End Libraries · OpenAI AI Foundations · Claude Academy (Claude API, Claude Code, MCP) · [all verified on my site](https://mvnuriddin.uz/#certificates)
+
 ## Selected repositories
 
 | Project | What it is |
