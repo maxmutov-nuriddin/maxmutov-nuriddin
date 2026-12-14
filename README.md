@@ -34,7 +34,7 @@ AI integrations: Claude API, Gemini, Groq, ElevenLabs.
 | [termoplanbackend](https://github.com/maxmutov-nuriddin/termoplanbackend) | Backend for the app |
 | [fierostore](https://github.com/maxmutov-nuriddin/fierostore) | Online store |
 | [LearningCenter](https://github.com/maxmutov-nuriddin/LearningCenter) | Learning platform |
-| [claude-skills](claude-skills) | Claude Code skills I wrote (repo audit) |
+| [claude-kit](https://github.com/maxmutov-nuriddin/claude-kit) | Open-source skills for AI coding agents (project audit) |
 
 ## Contact
 
