@@ -25,6 +25,14 @@ AI integrations: Claude API, Gemini, Groq, ElevenLabs.
 
 **Certificates:** freeCodeCamp Front-End Libraries · OpenAI AI Foundations · Claude Academy (Claude API, Claude Code, MCP) · [all verified on my site](https://mvnuriddin.uz/#certificates)
 
+## How I use AI in my work
+
+I use Claude Code as a reviewer and pair programmer, not as an autopilot. Every change goes through a branch, lint, typecheck and tests before it reaches `main`.
+
+- **Repo audits:** I wrote a reusable skill, [repo-audit](claude-skills/repo-audit/SKILL.md), that checks tests, CI, secrets and authorization. Running it on my own backend found two real bugs (any user could register as `admin`, and room/smeta/PDF endpoints did not check ownership). Both are fixed with tests.
+- **Tests and docs:** AI drafts, I verify against the code and run everything locally.
+- **Rule I follow:** nothing is published or merged without my review.
+
 ## Selected repositories
 
 | Project | What it is |
@@ -34,6 +42,7 @@ AI integrations: Claude API, Gemini, Groq, ElevenLabs.
 | [termoplanbackend](https://github.com/maxmutov-nuriddin/termoplanbackend) | Backend for the app |
 | [fierostore](https://github.com/maxmutov-nuriddin/fierostore) | Online store |
 | [LearningCenter](https://github.com/maxmutov-nuriddin/LearningCenter) | Learning platform |
+| [claude-skills](claude-skills) | Claude Code skills I wrote (repo audit) |
 
 ## Contact
 
